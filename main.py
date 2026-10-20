@@ -5,6 +5,7 @@ def userInput(pInputType):
         inputString = input("Enter Number: ")
     elif pInputType == "op":
         inputString = input("Enter Operation: ")
+
     if pInputType == "num":
         try:
             return (float(inputString))
@@ -14,7 +15,7 @@ def userInput(pInputType):
         if inputString[0] in ["+","-","*","/"]:
             return inputString
         else:
-            return userInput()
+            return userInput("op")
 
 def add(num1, num2):
     return num1+num2
@@ -47,4 +48,5 @@ def main():
         result = divide(num1, num2)
     print("Result:", result)
 
-main()
+if __name__ == "__main__":
+    main()
