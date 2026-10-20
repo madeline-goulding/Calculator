@@ -1,9 +1,13 @@
 
 def userInput(pInputType):
-    inputString = input("Enter: ")
+    inputString = 0
+    if pInputType == "num":
+        inputString = input("Enter Number: ")
+    elif pInputType == "op":
+        inputString = input("Enter Operation: ")
     if pInputType == "num":
         try:
-            return float(inputString)
+            return (float(inputString))
         except:
             return userInput("num")
     elif pInputType == "op":
@@ -14,10 +18,13 @@ def userInput(pInputType):
 
 def add(num1, num2):
     return num1+num2
+
 def subtract(num1, num2):
     return num1-num2
+
 def multiply(num1, num2):
     return num1*num2
+
 def divide(num1, num2):
     try:
         return num1/num2
