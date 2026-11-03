@@ -11,3 +11,7 @@ Python3
 Run using ./run.sh
 Enter the first number, operator (+ - * /), then second number
 The program prints Result: followed by the answer.
+
+## Testing/Checking
+Test using ./check.sh
+This will automatically run the script test_calculator.py, and will return if successful
