@@ -48,5 +48,5 @@ def main():
         result = divide(num1, num2)
     print("Result:", result)
 
-if __name__ == "__main__":
+if __name__ == ("__main__"):
     main()
